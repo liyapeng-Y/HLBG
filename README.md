@@ -62,13 +62,6 @@ The main dependencies include:
 - Python 3.9+
 - PyTorch (CUDA-enabled environment recommended)
 - PyTorch Geometric (`torch-geometric`, `torch-scatter`, `torch-sparse`)
-- `einops`
-- `deepdish`, `tables`
-- `pyreadr`
-- `networkx`
-- `scikit-learn`
-- `numpy`, `scipy`, `pandas`
-- `tqdm`, `tensorboard`
 
 Install the provided environment:
 
